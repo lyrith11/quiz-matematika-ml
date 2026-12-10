@@ -1,0 +1,125 @@
+{
+  "model_terpilih": "logistic_regression",
+  "cv_f1_macro": {
+    "naive_bayes": 0.7594097260763927,
+    "logistic_regression": 0.7994530161196828
+  },
+  "cv_std": {
+    "naive_bayes": 0.029850213399211668,
+    "logistic_regression": 0.046890558608110734
+  },
+  "uji_internal": {
+    "akurasi": 0.9,
+    "f1_macro": 0.8856421356421356,
+    "laporan": {
+      "barisan_deret": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "di_luar_cakupan": {
+        "precision": 1.0,
+        "recall": 0.4,
+        "f1-score": 0.5714285714285714,
+        "support": 5.0
+      },
+      "eksponen_log": {
+        "precision": 0.7142857142857143,
+        "recall": 1.0,
+        "f1-score": 0.8333333333333334,
+        "support": 5.0
+      },
+      "kuadrat": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "peluang": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "trigonometri": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "accuracy": 0.9,
+      "macro avg": {
+        "precision": 0.9246031746031745,
+        "recall": 0.9,
+        "f1-score": 0.8856421356421356,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9246031746031745,
+        "recall": 0.9,
+        "f1-score": 0.8856421356421358,
+        "support": 30.0
+      }
+    }
+  },
+  "uji_final": {
+    "akurasi": 0.9666666666666667,
+    "f1_macro": 0.9663299663299663,
+    "laporan": {
+      "barisan_deret": {
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1-score": 0.9090909090909091,
+        "support": 5.0
+      },
+      "di_luar_cakupan": {
+        "precision": 1.0,
+        "recall": 0.8,
+        "f1-score": 0.8888888888888888,
+        "support": 5.0
+      },
+      "eksponen_log": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "kuadrat": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "peluang": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "trigonometri": {
+        "precision": 1.0,
+        "recall": 1.0,
+        "f1-score": 1.0,
+        "support": 5.0
+      },
+      "accuracy": 0.9666666666666667,
+      "macro avg": {
+        "precision": 0.9722222222222223,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9663299663299663,
+        "support": 30.0
+      },
+      "weighted avg": {
+        "precision": 0.9722222222222222,
+        "recall": 0.9666666666666667,
+        "f1-score": 0.9663299663299664,
+        "support": 30.0
+      }
+    }
+  },
+  "ambang_keyakinan": 0.35,
+  "jumlah_data": 120,
+  "jumlah_data_uji_independen": 30,
+  "catatan": "Dataset lokal disusun untuk prototipe. Angka evaluasi bukan jaminan akurasi pada semua materi."
+}

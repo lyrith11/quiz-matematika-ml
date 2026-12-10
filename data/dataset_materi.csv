@@ -1,0 +1,121 @@
+﻿id,teks,topik,sumber_url,catatan_lisensi
+M0001,Akar-akar fungsi kuadrat merupakan koordinat x ketika grafik memotong atau menyinggung sumbu horizontal.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0002,Persamaan kuadrat adalah persamaan polinomial berderajat dua yang dapat ditulis ax^2 + bx + c = 0 dengan a tidak sama dengan nol.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0003,Persamaan x^2 - 5x + 6 = 0 dapat difaktorkan menjadi dua faktor linear untuk memperoleh akar-akarnya.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0004,"Jika nilai diskriminan lebih besar dari nol, grafik parabola memotong sumbu x pada dua titik yang berbeda.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0005,Metode melengkapkan kuadrat sempurna mengubah bentuk polinomial menjadi bentuk kuadrat binomial.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0006,Nilai minimum fungsi kuadrat terjadi pada titik puncak ketika koefisien a positif.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0007,"Grafik fungsi kuadrat berbentuk parabola, terbuka ke atas jika koefisien x kuadrat positif.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0008,"Untuk memperoleh titik potong grafik dengan sumbu y, masukkan x sama dengan nol ke fungsi kuadrat.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0009,Diskriminan negatif menunjukkan persamaan kuadrat tidak mempunyai akar real karena grafik tidak berpotongan dengan sumbu x.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0010,"Akar persamaan kuadrat dapat dicari melalui pemfaktoran, melengkapkan kuadrat sempurna, atau rumus abc.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0011,Sumbu simetri grafik fungsi kuadrat merupakan garis vertikal yang melewati titik puncak parabola.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0012,"Ketika diskriminan sama dengan nol, persamaan kuadrat memiliki akar kembar dan parabola menyinggung sumbu x.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0013,Jumlah akar persamaan kuadrat sama dengan minus koefisien b dibagi koefisien a menurut rumus Vieta.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0014,Diskriminan pada persamaan kuadrat dihitung dengan D = b^2 - 4ac untuk menentukan jenis akar real.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0015,Absis titik puncak parabola dapat dihitung menggunakan rumus x sama dengan minus b per dua a.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0016,Hasil kali kedua akar persamaan kuadrat adalah koefisien c dibagi koefisien a.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0017,Titik puncak fungsi parabola memuat nilai maksimum atau minimum yang diperoleh dengan substitusi absis puncak.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0018,"Bentuk umum fungsi kuadrat memuat suku x pangkat dua, suku x, dan konstanta.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0019,"Apabila koefisien utama fungsi kuadrat bernilai negatif, parabola terbuka ke bawah dan mempunyai nilai maksimum.",kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0020,Rumus abc menggunakan akar diskriminan dan penyebut dua kali koefisien a untuk mencari solusi persamaan kuadrat.,kuadrat,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0021,Logaritma pembagian dua bilangan dapat ditulis sebagai selisih logaritma pembilang dan penyebut.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0022,"Fungsi eksponen memiliki variabel pada bagian pangkat, bukan pada basis tetapnya.",eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0023,Pangkat negatif dapat diubah menjadi kebalikan dari bilangan berpangkat positif.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0024,"Basis logaritma harus positif dan tidak boleh sama dengan satu, sedangkan numerus harus positif.",eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0025,Nilai logaritma basis dua dari delapan adalah tiga karena dua pangkat tiga menghasilkan delapan.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0026,Grafik fungsi logaritma meningkat jika basisnya lebih besar dari satu.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0027,Pangkat nol dari bilangan bukan nol bernilai satu.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0028,Persamaan 3 pangkat x sama dengan 81 dapat dicari dengan menulis 81 sebagai pangkat dari tiga.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0029,Sifat logaritma menyatakan logaritma hasil kali dapat diuraikan menjadi penjumlahan dua logaritma dengan basis sama.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0030,Perubahan basis membantu menghitung logaritma ketika kalkulator hanya menyediakan basis tertentu.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0031,Eksponen menyatakan berapa kali suatu bilangan pokok dikalikan dengan dirinya sendiri.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0032,Logaritma dan eksponen saling berkaitan sebagai dua operasi matematika yang berlawanan.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0033,Persamaan eksponen dapat diselesaikan dengan menyamakan pangkat apabila kedua ruas memiliki basis positif yang sama dan bukan satu.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0034,Bentuk eksponen digunakan untuk menggambarkan pertumbuhan berlipat seperti populasi yang membesar setiap periode.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0035,"Pada perkalian bilangan berpangkat dengan basis sama, pangkat-pangkatnya dijumlahkan.",eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0036,Notasi ilmiah menggunakan bilangan antara satu dan sepuluh dikalikan dengan pangkat sepuluh.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0037,Logaritma merupakan operasi kebalikan dari perpangkatan dan memiliki basis serta numerus.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0038,Pembagian dua bilangan berpangkat dengan basis sama dilakukan dengan mengurangkan eksponennya.,eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0039,"Sifat pangkat menjelaskan perkalian, pembagian, dan pemangkatan dari bentuk eksponen.",eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0040,"Jika logaritma basis a dari x sama dengan n, hubungan eksponennya adalah a pangkat n sama dengan x.",eksponen_log,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0041,"Pola 2, 5, 8, 11 merupakan barisan aritmetika dengan beda tiga.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0042,"Barisan bilangan ganjil satu, tiga, lima, tujuh memiliki beda dua.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0043,Rumus jumlah deret geometri tak hingga adalah suku pertama dibagi satu dikurangi rasio.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0044,Deret geometri tak hingga mempunyai jumlah tertentu apabila nilai mutlak rasionya kurang dari satu.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0045,Jumlah beberapa suku awal barisan dapat dihitung tanpa menuliskan seluruh suku satu per satu.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0046,Barisan aritmetika merupakan urutan bilangan yang memiliki selisih tetap antara dua suku berurutan.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0047,Jumlah n suku pertama deret aritmetika menggunakan setengah n dikalikan jumlah suku pertama dan suku terakhir.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0048,Suku ke-n barisan aritmetika dapat dihitung melalui rumus Un sama dengan a ditambah n kurang satu dikali b.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0049,"Jika rasio barisan geometri negatif, tanda suku dapat berganti secara bergantian.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0050,"Pada barisan geometri, rasio biasanya ditulis menggunakan simbol r.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0051,Suku ke-n barisan geometri adalah suku pertama dikalikan rasio pangkat n kurang satu.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0052,Barisan geometri memiliki rasio tetap yang diperoleh dari pembagian dua suku berurutan.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0053,Deret geometri terbatas mempunyai banyak suku yang sudah ditentukan.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0054,Pola bilangan yang bertambah dengan selisih sama termasuk barisan aritmetika.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0055,"Untuk menghitung suku tertentu dari barisan, tentukan suku pertama, beda atau rasio, dan nomor sukunya.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0056,Deret merupakan penjumlahan suku-suku yang terdapat dalam suatu barisan bilangan.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0057,Deret aritmetika menjumlahkan suku-suku dari barisan yang memiliki beda konstan.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0058,"Suku pertama dalam barisan sering dilambangkan dengan a, sedangkan beda dilambangkan dengan b.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0059,"Pola 3, 6, 12, 24 merupakan barisan geometri karena setiap suku dikalikan dua.",barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0060,Beda barisan aritmetika diperoleh dengan mengurangkan suatu suku dengan suku sebelumnya.,barisan_deret,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0061,Satu putaran penuh memiliki besar sudut tiga ratus enam puluh derajat atau dua pi radian.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0062,Sudut elevasi digunakan untuk menggambarkan arah pandang ke objek yang letaknya lebih tinggi.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0063,Nilai perbandingan trigonometri dapat digunakan menghitung tinggi pohon dari jarak dan sudut elevasi.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0064,"Trigonometri sering diterapkan untuk mengukur jarak, ketinggian, dan kemiringan suatu objek.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0065,"Jika diketahui nilai tangen sudut lancip, perbandingan sinus dapat dicari menggunakan segitiga siku-siku.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0066,Tangen suatu sudut merupakan hasil pembagian sisi depan dengan sisi samping.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0067,Tangen tidak terdefinisi pada sudut yang membuat nilai cosinus sama dengan nol.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0068,Aturan sinus dan aturan cosinus digunakan untuk menyelesaikan segitiga yang tidak harus siku-siku.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0069,Sudut depresi terbentuk ketika pengamat melihat objek yang berada lebih rendah dari posisi pengamat.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0070,"Perbandingan sinus, cosinus, dan tangen bergantung pada sudut yang sedang diamati.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0071,Sinus suatu sudut pada segitiga siku-siku adalah panjang sisi depan dibagi sisi miring.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0072,Grafik sinus dan cosinus berbentuk gelombang periodik.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0073,Identitas dasar trigonometri menyatakan sinus kuadrat ditambah cosinus kuadrat sama dengan satu.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0074,Cosinus merupakan perbandingan sisi samping terhadap sisi miring pada segitiga siku-siku.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0075,"Pada segitiga siku-siku, teorema Pythagoras menghubungkan sisi depan, sisi samping, dan sisi miring sebelum rasio trigonometri ditentukan.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0076,"Sudut istimewa trigonometri meliputi tiga puluh, empat puluh lima, dan enam puluh derajat.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0077,Trigonometri mempelajari hubungan antara besar sudut dan perbandingan panjang sisi segitiga.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0078,"Nilai sinus tiga puluh derajat sama dengan setengah, sedangkan cosinus enam puluh derajat juga setengah.",trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0079,Nilai tangen empat puluh lima derajat adalah satu.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0080,Konversi derajat ke radian dilakukan dengan mengalikan besar derajat dengan pi per seratus delapan puluh.,trigonometri,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0081,Peluang komplemen suatu kejadian sama dengan satu dikurangi peluang kejadian tersebut.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0082,Nilai peluang berada pada interval nol sampai satu.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0083,Permutasi menghitung susunan objek ketika urutan atau posisi hasil pemilihan diperhatikan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0084,"Dalam permainan dadu, kejadian jumlah mata dadu minimal delapan dihitung dari pasangan yang memenuhi batas tersebut.",peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0085,Pelemparan dua dadu memiliki tiga puluh enam pasangan hasil yang mungkin.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0086,Distribusi peluang menghubungkan nilai suatu variabel acak dengan peluang kemunculannya.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0087,Kombinasi digunakan untuk menghitung banyak cara memilih objek ketika urutan tidak diperhatikan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0088,Peluang kejadian dihitung dengan membagi banyak hasil yang diinginkan dengan banyak seluruh hasil yang mungkin.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0089,Frekuensi harapan diperoleh dari jumlah percobaan dikalikan peluang kejadian.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0090,Peluang terambil bola merah dari kotak dihitung dari jumlah bola merah dibandingkan jumlah seluruh bola.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0091,"Jika semua hasil memiliki kemungkinan sama, peluang dapat ditentukan dengan pencacahan sederhana.",peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0092,Ruang sampel merupakan himpunan semua hasil yang mungkin dari sebuah percobaan acak.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0093,Kejadian merupakan bagian dari ruang sampel yang sedang diperhatikan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0094,Kejadian saling lepas adalah dua kejadian yang tidak dapat terjadi bersamaan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0095,Peluang kejadian majemuk dapat dianalisis menggunakan aturan penjumlahan atau perkalian peluang.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0096,Peluang adalah ukuran kemungkinan terjadinya suatu kejadian dalam ruang sampel.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0097,Percobaan acak adalah kegiatan yang hasil akhirnya tidak dapat dipastikan sebelum dilakukan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0098,Peluang munculnya gambar saat sebuah koin seimbang dilempar adalah satu per dua.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0099,Banyak cara memilih ketua dan wakil dari sejumlah siswa bergantung pada apakah jabatan dibedakan.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0100,Faktorial dari bilangan bulat positif merupakan hasil perkalian seluruh bilangan dari satu sampai bilangan tersebut.,peluang,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0101,Turunan fungsi digunakan untuk mencari gradien garis singgung dan laju perubahan sesaat.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0102,Determinan matriks persegi dua kali dua diperoleh dari hasil kali diagonal utama dikurangi diagonal lainnya.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0103,Teks eksposisi menyampaikan pendapat atau informasi disertai argumen pendukung.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0104,Sistem persamaan linear dua variabel dapat diselesaikan dengan eliminasi atau substitusi.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0105,Peta topografi menggambarkan bentuk permukaan bumi menggunakan garis kontur.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0106,Fotosintesis adalah proses tumbuhan mengubah energi cahaya menjadi energi kimia.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0107,Integral tentu dapat digunakan untuk menghitung luas daerah di bawah kurva.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0108,Suhu air mendidih pada tekanan atmosfer normal sekitar seratus derajat Celsius.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0109,Bilangan prima hanya memiliki dua faktor positif yaitu satu dan dirinya sendiri.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0110,Limit fungsi mempelajari nilai yang didekati suatu fungsi ketika variabel mendekati titik tertentu.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0111,Median adalah nilai tengah dari data yang telah diurutkan.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0112,"Sistem pernapasan manusia melibatkan hidung, trakea, bronkus, dan paru-paru.",di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0113,Ekonomi mempelajari cara individu dan masyarakat mengelola sumber daya yang terbatas.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0114,Modus merupakan nilai yang paling sering muncul di dalam kumpulan data statistik.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0115,Vektor memiliki besar dan arah serta dapat direpresentasikan melalui komponen koordinat.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0116,Teorema Pythagoras menyatakan jumlah kuadrat kedua sisi siku-siku sama dengan kuadrat sisi miring.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0117,Kerajaan Sriwijaya berkembang sebagai kerajaan maritim di wilayah Nusantara.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0118,Pecahan biasa menyatakan bagian dari keseluruhan dengan pembilang dan penyebut.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0119,Volume kubus diperoleh dari panjang rusuk pangkat tiga.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.
+M0120,Persamaan linear satu variabel memiliki bentuk ax ditambah b sama dengan nol.,di_luar_cakupan,disusun_sendiri,Teks orisinal/kompilasi tim; tidak menyalin sumber berhak cipta.

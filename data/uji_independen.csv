@@ -1,0 +1,31 @@
+﻿id,teks,topik,sumber_url,catatan_lisensi
+I001,"Untuk menentukan titik potong sumbu horizontal, cari nilai x yang membuat fungsi parabola sama dengan nol.",kuadrat,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I002,Bentuk ax² + bx + c disebut kuadrat karena pangkat tertinggi variabelnya dua.,kuadrat,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I003,"Pada grafik parabola, koordinat puncak menentukan titik tertinggi atau terendah kurva.",kuadrat,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I004,Nilai b kuadrat dikurangi empat kali a kali c disebut diskriminan dari persamaan kuadrat.,kuadrat,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I005,Pemfaktoran persamaan kuadrat dilakukan dengan mencari pasangan faktor konstanta yang jumlahnya sesuai koefisien linear.,kuadrat,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I006,Pertumbuhan bakteri yang jumlahnya menjadi tiga kali lipat setiap jam dapat dimodelkan dengan fungsi eksponensial.,eksponen_log,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I007,"Untuk mengubah bentuk logaritma menjadi bentuk pangkat, gunakan definisi basis dipangkatkan hasil logaritmanya.",eksponen_log,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I008,"Dalam sifat pembagian perpangkatan, eksponen di pembilang dikurangi eksponen di penyebut jika bilangan pokok sama.",eksponen_log,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I009,Nilai logaritma menunjukkan eksponen yang diperlukan agar suatu basis menghasilkan numerus tertentu.,eksponen_log,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I010,"Pada persamaan dengan bilangan pokok sama, variabel dapat ditentukan melalui persamaan pada bagian pangkat.",eksponen_log,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I011,"Jika setiap anggota urutan bilangan bertambah empat, pola tersebut mempunyai beda konstan.",barisan_deret,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I012,"Dalam barisan geometri, perbandingan antara suku kedua dan suku pertama sama dengan perbandingan suku berikutnya.",barisan_deret,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I013,Jumlah beberapa suku pertama suatu pola bilangan disebut deret.,barisan_deret,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I014,"Untuk menghitung jumlah deret aritmetika, gunakan banyak suku dan nilai suku awal serta suku akhir.",barisan_deret,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I015,Deret geometri konvergen apabila nilai absolut rasionya lebih kecil daripada satu.,barisan_deret,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I016,Sisi miring pada segitiga siku-siku selalu berhadapan dengan sudut sembilan puluh derajat.,trigonometri,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I017,Rasio cosinus membandingkan sisi yang berdekatan dengan sudut terhadap sisi hipotenusa.,trigonometri,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I018,Pengukuran tinggi gedung dari jarak pengamat dan sudut elevasi merupakan penerapan trigonometri.,trigonometri,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I019,Sudut dapat dinyatakan dalam satuan derajat ataupun radian.,trigonometri,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I020,Nilai sinus sebuah sudut lancip dapat dihitung dengan membandingkan sisi di depan sudut dan hipotenusa.,trigonometri,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I021,"Saat mengambil satu kartu secara acak, peluang mendapatkan kartu merah bergantung pada jumlah kartu merah dan total kartu.",peluang,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I022,"Jika urutan tiga orang dalam sebuah barisan diperhatikan, perhitungan menggunakan konsep permutasi.",peluang,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I023,Banyak susunan berbeda dari pemilihan beberapa objek dapat dihitung melalui faktorial.,peluang,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I024,Frekuensi harapan memprediksi berapa kali suatu hasil terjadi dalam sejumlah percobaan.,peluang,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I025,Seluruh kemungkinan hasil pelemparan dua buah dadu membentuk ruang sampel yang berisi pasangan angka.,peluang,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I026,"Untuk menentukan gradien kurva pada titik tertentu, hitung turunan pertama fungsi tersebut.",di_luar_cakupan,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I027,Rata-rata aritmetika diperoleh dengan membagi jumlah seluruh data dengan banyak data.,di_luar_cakupan,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I028,Matriks dapat dijumlahkan jika kedua matriks memiliki ordo yang sama.,di_luar_cakupan,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I029,Luas permukaan tabung mencakup dua lingkaran dan satu bidang lengkung.,di_luar_cakupan,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
+I030,Hukum Newton kedua menghubungkan resultan gaya dengan massa dan percepatan benda.,di_luar_cakupan,ditulis_terpisah_untuk_uji_independen,Teks uji independen; tidak dimasukkan ke data pelatihan.
