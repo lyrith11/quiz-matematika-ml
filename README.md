@@ -124,7 +124,3 @@ quiz-matematika-ml/
 4. PDF hasil scan/foto belum didukung karena membutuhkan OCR.
 5. Isian singkat pada versi ini menerima bilangan bulat, desimal, dan pecahan. Jawaban bentuk aljabar atau bentuk akar belum didukung.
 6. Langkah dan pembahasan tersedia untuk setiap template, tetapi cakupan konsepnya terbatas pada soal-soal yang dibuat oleh generator.
-
-## Penggunaan melalui GitHub
-
-Jangan mengunggah data pribadi atau kunci rahasia. Model dan dataset prototipe dapat disimpan dalam repositori; folder `.venv/` dan cache sudah diabaikan melalui `.gitignore`.
